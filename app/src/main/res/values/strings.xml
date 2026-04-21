@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">DistribuidoraApp</string>
+    <string name="title_text">Distribuidora de Alimentos</string>
+    <string name="temperature_label">Temperatura del transporte:</string>
+    <string name="temperature_value">--°C</string>
+    <string name="delivery_title">Cálculo de Costo de Despacho</string>
+    <string name="purchase_amount_label">Monto de compra (CLP):</string>
+    <string name="purchase_amount_hint">Ingrese monto de compra</string>
+    <string name="distance_label">Distancia a la plaza de armas:</string>
+    <string name="distance_value">-- km</string>
+    <string name="calculate_button">Calcular Costo de Despacho</string>
+    <string name="result_label">Costo de despacho:</string>
+    <string name="result_value">$0</string>
+    <string name="alert_icon_description">Icono de alerta</string>
+    <string name="temperature_alert_text">¡TEMPERATURA CRÍTICA!\nLa temperatura está fuera del rango permitido.\n\nVerifique el sistema de refrigeración inmediatamente.</string>
+</resources>

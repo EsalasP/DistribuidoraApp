@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<style name="AlertDialogTheme" parent="Theme.AppCompat.Light.Dialog.Alert">
+    <item name="colorAccent">#FF0000</item>
+    <item name="android:textColorPrimary">#000000</item>
+    <item name="android:background">@android:color/transparent</item>
+    <item name="android:buttonBarButtonStyle">@style/AlertButtonStyle</item>
+</style>
+
+<style name="AlertButtonStyle" parent="Widget.AppCompat.Button.ButtonBar.AlertDialog">
+    <item name="android:textColor">#FF0000</item>
+    <item name="android:textStyle">bold</item>
+    <item name="android:textSize">16sp</item>
+</style>
+</resources>
